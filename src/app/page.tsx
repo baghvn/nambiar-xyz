@@ -1,102 +1,64 @@
-import Image from "next/image";
 import Link from "next/link";
-import { collections } from "@/lib/collections";
+
+const writing = [
+  {
+    title: "Essays on technology, operations and AI",
+    note: "First essays in preparation.",
+  },
+];
 
 export default function Home() {
-  const featured = collections[0];
-
   return (
-    <div>
-      {/* Hero */}
-      <section className="max-w-6xl mx-auto px-6 py-16 sm:py-24 lg:py-36">
-        <div className="max-w-2xl">
-          <p className="text-xs tracking-widest uppercase text-[#888] mb-5">
-            Street & Travel Photography
-          </p>
-          <h1 className="text-[1.6rem] sm:text-4xl lg:text-6xl font-light leading-snug mb-6 text-[#111]">
-            Capturing the rhythm of the world.
-          </h1>
-          <p className="text-sm sm:text-base text-[#555] leading-relaxed max-w-xl">
-            One street, one frame, one fleeting moment at a time. Wandering
-            through cityscapes and quiet backstreets — documenting the stories
-            that unfold in everyday life.
-          </p>
-          <div className="mt-8">
-            <Link
-              href="/work"
-              className="inline-flex items-center gap-3 text-xs tracking-widest uppercase text-[#111] border-b border-[#111] pb-1 hover:text-[#888] hover:border-[#888] transition-colors"
-            >
-              View Work
-              <span>→</span>
-            </Link>
-          </div>
-        </div>
+    <div className="max-w-5xl mx-auto px-6 py-20 sm:py-28 lg:py-40">
+      {/* Identity */}
+      <section className="max-w-2xl">
+        <p className="text-xs tracking-[0.25em] uppercase text-[#888] mb-6">
+          Technology · Operations · AI
+        </p>
+        <h1 className="font-[family-name:var(--font-cormorant)] text-3xl sm:text-5xl lg:text-6xl font-light leading-tight text-[#111] mb-8">
+          Building technology that works at scale, and writing about what we
+          learn along the way.
+        </h1>
+        <p className="text-sm sm:text-base text-[#555] leading-relaxed max-w-xl">
+          Notes on platforms, operating models and the practical side of AI
+          adoption.
+        </p>
       </section>
 
-      {/* Featured image — full bleed */}
-      <section className="relative w-full aspect-[4/3] sm:aspect-[16/9] lg:aspect-[21/9] overflow-hidden">
-        <Image
-          src={featured.coverImage}
-          alt={featured.title}
-          fill
-          className="object-cover"
-          priority
-          sizes="100vw"
-        />
-        <div className="absolute inset-0 bg-black/10" />
-        <div className="absolute bottom-6 left-6">
-          <p className="text-xs tracking-widest uppercase text-white/70 mb-1">
-            Latest collection
-          </p>
-          <Link
-            href={`/work/${featured.slug}`}
-            className="text-base sm:text-2xl font-light text-white hover:opacity-70 transition-opacity"
-          >
-            {featured.title} — {featured.year}
-          </Link>
-        </div>
-      </section>
+      <hr className="my-16 border-[#e5e5e5]" />
 
-      {/* Collections grid */}
-      <section className="max-w-6xl mx-auto px-6 py-16 sm:py-24">
-        <div className="flex items-baseline justify-between mb-10">
-          <h2 className="text-xs tracking-widest uppercase text-[#888]">
-            Collections
-          </h2>
-          <Link
-            href="/work"
-            className="text-xs tracking-widest uppercase text-[#888] hover:text-[#111] transition-colors"
-          >
-            All Work →
-          </Link>
-        </div>
-        <div className="grid grid-cols-1 min-[480px]:grid-cols-2 gap-6 sm:gap-8">
-          {collections.map((col) => (
-            <Link
-              key={col.slug}
-              href={`/work/${col.slug}`}
-              className="group block"
-            >
-              <div className="relative aspect-[4/3] overflow-hidden bg-[#eee] mb-3">
-                <Image
-                  src={col.coverImage}
-                  alt={col.title}
-                  fill
-                  className="object-cover transition-transform duration-700 group-hover:scale-105"
-                  sizes="(max-width: 640px) 100vw, 50vw"
-                />
-              </div>
-              <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
-                <h3 className="text-sm font-medium text-[#111]">
-                  {col.title}
-                </h3>
-                <span className="text-xs text-[#888]">
-                  {col.location} · {col.year}
-                </span>
-              </div>
-            </Link>
+      {/* Writing */}
+      <section>
+        <h2 className="text-xs tracking-[0.25em] uppercase text-[#111] mb-8">
+          Writing
+        </h2>
+        <ul className="space-y-6">
+          {writing.map((item) => (
+            <li key={item.title} className="border-b border-[#e5e5e5] pb-6">
+              <p className="text-lg sm:text-xl text-[#111] mb-2">{item.title}</p>
+              <p className="text-sm text-[#888]">{item.note}</p>
+            </li>
           ))}
-        </div>
+        </ul>
+      </section>
+
+      {/* Photography placeholder */}
+      <section className="mt-20">
+        <h2 className="text-xs tracking-[0.25em] uppercase text-[#111] mb-4">
+          Photography
+        </h2>
+        <p className="text-sm text-[#888]">Coming soon.</p>
+      </section>
+
+      {/* Contact */}
+      <section className="mt-20">
+        <Link
+          href="/contact"
+          className="inline-flex items-center gap-3 text-xs tracking-widest uppercase text-[#111] border-b border-[#111] pb-1 hover:text-[#888] hover:border-[#888] transition-colors"
+        >
+          Get in touch
+          <span>→</span>
+        </Link>
       </section>
     </div>
   );
