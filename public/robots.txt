@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nambiar.xyz/sitemap.xml
