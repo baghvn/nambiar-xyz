@@ -1,5 +1,3 @@
-import ContactForm from "./ContactForm";
-
 export const metadata = {
   title: "Contact — Vishnu Nambiar",
 };
@@ -36,7 +34,13 @@ export default function ContactPage() {
         </div>
 
         <div className="relative">
-          <ContactForm />
+          <p className="mb-6 text-[11px] uppercase tracking-[0.28em] text-[#8a7048]">
+            Email form
+          </p>
+          <p className="font-serif text-3xl font-light text-[#1c1b19]">Coming soon.</p>
+          <p className="mt-6 max-w-md font-serif text-lg font-light leading-relaxed text-[#3a3731]">
+            For now, LinkedIn is the fastest way to reach me.
+          </p>
         </div>
       </div>
     </div>
