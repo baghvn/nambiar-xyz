@@ -27,7 +27,6 @@ export default function AboutPage() {
 
         <dl className="self-start border-t border-[#d9d2c3]">
           {[
-            { label: "Based in", value: "Manila" },
             { label: "Focus", value: "Technology operations, platforms, AI" },
           ].map((item) => (
             <div key={item.label} className="border-b border-[#d9d2c3] py-6">
