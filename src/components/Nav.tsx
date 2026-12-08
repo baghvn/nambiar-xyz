@@ -19,7 +19,7 @@ export default function Nav() {
         <nav className="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
           <Link
             href="/"
-            className="font-serif text-base tracking-[0.2em] uppercase text-[#1c1b19] hover:text-[#8a7048] transition-colors"
+            className="font-serif text-base tracking-[0.2em] uppercase text-[#1c1b19] hover:text-[#7a6240] transition-colors"
             onClick={() => setOpen(false)}
           >
             Vishnu Nambiar
@@ -33,7 +33,7 @@ export default function Nav() {
                   href={link.href}
                   className={`text-xs tracking-widest uppercase transition-colors ${
                     pathname === link.href
-                      ? "text-[#8a7048]"
+                      ? "text-[#7a6240]"
                       : "text-[#6f6a60] hover:text-[#1c1b19]"
                   }`}
                 >
@@ -65,7 +65,7 @@ export default function Nav() {
                 <Link
                   href={link.href}
                   onClick={() => setOpen(false)}
-                  className="font-serif text-4xl font-light text-[#1c1b19] hover:text-[#8a7048] transition-colors"
+                  className="font-serif text-4xl font-light text-[#1c1b19] hover:text-[#7a6240] transition-colors"
                 >
                   {link.label}
                 </Link>

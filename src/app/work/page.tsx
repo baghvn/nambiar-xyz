@@ -1,35 +1,32 @@
 export const metadata = {
   title: "Portfolio — Vishnu Nambiar",
   description:
-    "Areas of work by Vishnu Nambiar: technology operations, operating models and AI adoption.",
+    "Areas of technology Vishnu Nambiar works in: product, platforms, engineering, operations and AI.",
 };
 
 const areas = [
   {
-    title: "Technology operations",
-    text: "Production platforms with clear ownership and reliability that can be measured.",
+    title: "Product and platforms",
+    text: "Product direction and platform architecture, with clear choices about what to build, buy or retire.",
   },
   {
-    title: "Operating models",
-    text: "Organisation, governance and vendor arrangements that put decisions with the people closest to the work.",
+    title: "Engineering and operations",
+    text: "Engineering leadership, delivery and production operations, with clear ownership and reliability that can be measured.",
   },
   {
-    title: "AI adoption",
-    text: "Practical use of AI, with controls, costs and data boundaries settled before launch.",
+    title: "AI and the commercial side",
+    text: "Practical use of AI, with controls, costs and data boundaries settled before launch. Vendor, budget and commercial decisions made with the same discipline.",
   },
 ];
 
 export default function PortfolioPage() {
   return (
     <div className="mx-auto max-w-5xl px-6 py-24 sm:py-32">
-      <p className="mb-6 text-[11px] uppercase tracking-[0.32em] text-[#8a7048]">
-        Portfolio
-      </p>
       <h1 className="font-serif text-5xl font-light text-[#1c1b19] sm:text-6xl">
         Portfolio
       </h1>
       <p className="mt-8 max-w-2xl font-serif text-xl font-light leading-relaxed text-[#3a3731]">
-        The areas I work in.
+        The areas of technology I work in, from product to the commercial case.
       </p>
 
       <div className="mt-20 divide-y divide-[#d9d2c3] border-y border-[#d9d2c3]">
@@ -39,7 +36,7 @@ export default function PortfolioPage() {
             className="grid gap-6 py-12 md:grid-cols-[1fr_2fr] md:gap-16"
           >
             <div className="flex items-baseline gap-4">
-              <span className="font-serif text-sm text-[#8a7048]">
+              <span className="font-serif text-sm text-[#7a6240]">
                 0{i + 1}
               </span>
               <h2 className="font-serif text-2xl font-light text-[#1c1b19]">

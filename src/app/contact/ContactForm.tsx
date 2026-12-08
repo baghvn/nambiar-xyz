@@ -5,7 +5,7 @@ import { useState } from "react";
 type Status = "idle" | "sending" | "sent" | "error";
 
 const field =
-  "w-full border-b border-[#d9d2c3] bg-transparent py-3 font-sans text-base text-[#1c1b19] placeholder:text-[#a39c8c] focus:border-[#8a7048] focus:outline-none";
+  "w-full border-b border-[#d9d2c3] bg-transparent py-3 font-sans text-base text-[#1c1b19] placeholder:text-[#a39c8c] focus:border-[#7a6240] focus:outline-none";
 
 export default function ContactForm() {
   const [status, setStatus] = useState<Status>("idle");
@@ -58,14 +58,14 @@ export default function ContactForm() {
       </div>
 
       <label className="block">
-        <span className="mb-1 block text-[11px] uppercase tracking-[0.28em] text-[#8a7048]">
+        <span className="mb-1 block text-[11px] uppercase tracking-[0.28em] text-[#7a6240]">
           Name
         </span>
         <input name="name" required maxLength={100} autoComplete="name" className={field} />
       </label>
 
       <label className="block">
-        <span className="mb-1 block text-[11px] uppercase tracking-[0.28em] text-[#8a7048]">
+        <span className="mb-1 block text-[11px] uppercase tracking-[0.28em] text-[#7a6240]">
           Email
         </span>
         <input
@@ -79,7 +79,7 @@ export default function ContactForm() {
       </label>
 
       <label className="block">
-        <span className="mb-1 block text-[11px] uppercase tracking-[0.28em] text-[#8a7048]">
+        <span className="mb-1 block text-[11px] uppercase tracking-[0.28em] text-[#7a6240]">
           Message
         </span>
         <textarea
@@ -96,7 +96,7 @@ export default function ContactForm() {
         <button
           type="submit"
           disabled={status === "sending"}
-          className="border-b border-[#1c1b19] pb-2 text-[11px] uppercase tracking-[0.3em] text-[#1c1b19] transition-colors hover:border-[#8a7048] hover:text-[#8a7048] disabled:opacity-50"
+          className="border-b border-[#1c1b19] pb-2 text-[11px] uppercase tracking-[0.3em] text-[#1c1b19] transition-colors hover:border-[#7a6240] hover:text-[#7a6240] disabled:opacity-50"
         >
           {status === "sending" ? "Sending…" : "Send message"}
         </button>
