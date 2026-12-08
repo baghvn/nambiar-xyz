@@ -27,8 +27,7 @@ export default function Home() {
         </h1>
         <p className="mt-10 max-w-2xl font-serif text-2xl font-light leading-relaxed text-[#3a3731] sm:text-3xl">
           Technology leader across fintech, e-commerce and enterprise software.
-          I write about technology: what we build, how we run it and what it
-          earns.
+          I write about technology, from what we build to how we run it.
         </p>
       </section>
 
