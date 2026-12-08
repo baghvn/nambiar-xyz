@@ -1,20 +1,21 @@
 export const metadata = {
   title: "Portfolio — Vishnu Nambiar",
-  description: "Areas of work and selected engagements by Vishnu Nambiar.",
+  description:
+    "Areas of work by Vishnu Nambiar: technology operations, operating models and AI adoption.",
 };
 
 const areas = [
   {
     title: "Technology operations",
-    text: "Running production platforms with clear ownership, measurable reliability and teams that can keep up with change.",
+    text: "Production platforms with clear ownership and reliability that can be measured.",
   },
   {
     title: "Operating models",
-    text: "Structuring organisations, governance and vendor relationships so technology decisions are made close to the work.",
+    text: "Organisation, governance and vendor arrangements that put decisions with the people closest to the work.",
   },
   {
     title: "AI adoption",
-    text: "Turning AI from demonstrations into dependable tools, with the controls, costs and data boundaries worked out up front.",
+    text: "Practical use of AI, with controls, costs and data boundaries settled before launch.",
   },
 ];
 
@@ -25,10 +26,10 @@ export default function PortfolioPage() {
         Portfolio
       </p>
       <h1 className="font-serif text-5xl font-light text-[#1c1b19] sm:text-6xl">
-        Work
+        Portfolio
       </h1>
       <p className="mt-8 max-w-2xl font-serif text-xl font-light leading-relaxed text-[#3a3731]">
-        Three areas I spend most of my time on.
+        The areas I work in.
       </p>
 
       <div className="mt-20 divide-y divide-[#d9d2c3] border-y border-[#d9d2c3]">
@@ -53,8 +54,7 @@ export default function PortfolioPage() {
       </div>
 
       <p className="mt-16 max-w-2xl text-sm leading-relaxed text-[#6f6a60]">
-        Selected engagements will be added here once each one has been reviewed
-        for what can be shared publicly.
+        Case studies to follow.
       </p>
     </div>
   );

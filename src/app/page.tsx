@@ -3,15 +3,11 @@ import Link from "next/link";
 const pillars = [
   {
     title: "Platforms and operations",
-    text: "Designing the platforms, operating models and teams that keep technology reliable as it grows.",
+    text: "Reliable platforms, clear ownership and teams organised to run them.",
   },
   {
     title: "AI in practice",
-    text: "What to automate, what to keep human, and how to govern new tools so they earn their place.",
-  },
-  {
-    title: "Writing",
-    text: "Notes on technology operations, operating models and the practical side of AI adoption.",
+    text: "Where to automate, where to keep people, and how to govern the tools that stay.",
   },
 ];
 
@@ -20,14 +16,14 @@ export default function Home() {
     <div>
       <section className="mx-auto max-w-5xl px-6 pb-24 pt-24 sm:pt-36 lg:pt-44">
         <p className="mb-8 text-[11px] uppercase tracking-[0.32em] text-[#8a7048]">
-          Technology · Operations · AI
+          Technology executive
         </p>
         <h1 className="font-serif text-5xl font-light leading-[1.05] text-[#1c1b19] sm:text-7xl">
           Vishnu Nambiar
         </h1>
         <p className="mt-10 max-w-2xl font-serif text-2xl font-light leading-relaxed text-[#3a3731] sm:text-3xl">
-          Building technology that works at scale, and writing about what the
-          work teaches along the way.
+          Technology leader across fintech, e-commerce and enterprise software.
+          I write about running technology well.
         </p>
       </section>
 
@@ -35,7 +31,7 @@ export default function Home() {
         <hr className="border-[#d9d2c3]" />
       </div>
 
-      <section className="mx-auto grid max-w-5xl gap-14 px-6 py-24 md:grid-cols-3">
+      <section className="mx-auto grid max-w-5xl gap-14 px-6 py-24 md:grid-cols-2">
         {pillars.map((p) => (
           <div key={p.title}>
             <h2 className="mb-4 font-serif text-2xl font-light text-[#1c1b19]">
@@ -51,7 +47,7 @@ export default function Home() {
           href="/contact"
           className="inline-flex items-center gap-4 border-b border-[#1c1b19] pb-2 text-[11px] uppercase tracking-[0.3em] text-[#1c1b19] transition-colors hover:border-[#8a7048] hover:text-[#8a7048]"
         >
-          Get in touch <span aria-hidden>→</span>
+          Contact <span aria-hidden>→</span>
         </Link>
       </section>
     </div>

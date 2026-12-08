@@ -19,11 +19,11 @@ const dmSans = DM_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Vishnu Nambiar",
-  description: "Technology operations, platforms and AI, by Vishnu Nambiar.",
+  title: "Vishnu Nambiar | Technology executive",
+  description: "Vishnu Nambiar writes on technology operations, platforms and AI adoption.",
   openGraph: {
-    title: "Vishnu Nambiar",
-    description: "Technology operations, platforms and AI, by Vishnu Nambiar.",
+    title: "Vishnu Nambiar | Technology executive",
+    description: "Vishnu Nambiar writes on technology operations, platforms and AI adoption.",
     url: "https://nambiar.xyz",
     siteName: "Vishnu Nambiar",
     type: "website",
