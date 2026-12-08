@@ -20,10 +20,10 @@ const dmSans = DM_Sans({
 
 export const metadata: Metadata = {
   title: "Vishnu Nambiar",
-  description: "Street and travel photography by Vishnu Nambiar.",
+  description: "Technology operations, platforms and AI, by Vishnu Nambiar.",
   openGraph: {
     title: "Vishnu Nambiar",
-    description: "Street and travel photography by Vishnu Nambiar.",
+    description: "Technology operations, platforms and AI, by Vishnu Nambiar.",
     url: "https://nambiar.xyz",
     siteName: "Vishnu Nambiar",
     type: "website",
@@ -37,7 +37,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={`${cormorant.variable} ${dmSans.variable}`}>
-      <body className="min-h-screen flex flex-col bg-[#fafafa] text-[#111] font-sans">
+      <body className="min-h-screen flex flex-col bg-[#f7f4ee] text-[#1c1b19] font-sans">
         <Nav />
         <main className="flex-1 pt-0">{children}</main>
         <Footer />

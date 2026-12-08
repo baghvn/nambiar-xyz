@@ -8,18 +8,18 @@ export default function Nav() {
   const [open, setOpen] = useState(false);
 
   const links = [
-    { href: "/work", label: "Work" },
+    { href: "/work", label: "Portfolio" },
     { href: "/about", label: "About" },
     { href: "/contact", label: "Contact" },
   ];
 
   return (
     <>
-      <header className="sticky top-0 z-50 bg-[#fafafa]/90 backdrop-blur-sm border-b border-[#e5e5e5]">
-        <nav className="max-w-6xl mx-auto px-6 h-14 flex items-center justify-between">
+      <header className="sticky top-0 z-50 bg-[#f7f4ee]/90 backdrop-blur-sm border-b border-[#d9d2c3]">
+        <nav className="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
           <Link
             href="/"
-            className="text-sm font-medium tracking-widest uppercase text-[#111] hover:text-[#555] transition-colors"
+            className="font-serif text-base tracking-[0.2em] uppercase text-[#1c1b19] hover:text-[#8a7048] transition-colors"
             onClick={() => setOpen(false)}
           >
             Vishnu Nambiar
@@ -33,8 +33,8 @@ export default function Nav() {
                   href={link.href}
                   className={`text-xs tracking-widest uppercase transition-colors ${
                     pathname === link.href
-                      ? "text-[#111]"
-                      : "text-[#888] hover:text-[#111]"
+                      ? "text-[#8a7048]"
+                      : "text-[#6f6a60] hover:text-[#1c1b19]"
                   }`}
                 >
                   {link.label}
@@ -49,23 +49,23 @@ export default function Nav() {
             onClick={() => setOpen(!open)}
             aria-label="Toggle menu"
           >
-            <span className={`block w-6 h-px bg-[#111] transition-all duration-300 ${open ? "rotate-45 translate-y-2" : ""}`} />
-            <span className={`block w-6 h-px bg-[#111] transition-all duration-300 ${open ? "opacity-0" : ""}`} />
-            <span className={`block w-6 h-px bg-[#111] transition-all duration-300 ${open ? "-rotate-45 -translate-y-2" : ""}`} />
+            <span className={`block w-6 h-px bg-[#1c1b19] transition-all duration-300 ${open ? "rotate-45 translate-y-2" : ""}`} />
+            <span className={`block w-6 h-px bg-[#1c1b19] transition-all duration-300 ${open ? "opacity-0" : ""}`} />
+            <span className={`block w-6 h-px bg-[#1c1b19] transition-all duration-300 ${open ? "-rotate-45 -translate-y-2" : ""}`} />
           </button>
         </nav>
       </header>
 
       {/* Mobile menu overlay */}
       {open && (
-        <div className="fixed inset-0 z-40 bg-[#fafafa] flex flex-col pt-14 sm:hidden">
+        <div className="fixed inset-0 z-40 bg-[#f7f4ee] flex flex-col pt-14 sm:hidden">
           <ul className="flex flex-col px-6 py-10 gap-8">
             {links.map((link) => (
               <li key={link.href}>
                 <Link
                   href={link.href}
                   onClick={() => setOpen(false)}
-                  className="text-3xl font-light text-[#111] hover:text-[#888] transition-colors"
+                  className="font-serif text-4xl font-light text-[#1c1b19] hover:text-[#8a7048] transition-colors"
                 >
                   {link.label}
                 </Link>

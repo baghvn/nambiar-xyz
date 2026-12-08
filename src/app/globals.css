@@ -6,16 +6,18 @@
 }
 
 :root {
-  --background: #fafafa;
-  --foreground: #111111;
-  --accent: #888888;
-  --border: #e5e5e5;
+  --background: #f7f4ee;
+  --foreground: #1c1b19;
+  --accent: #8a7048;
+  --border: #d9d2c3;
 }
 
-* {
-  box-sizing: border-box;
-  padding: 0;
-  margin: 0;
+@layer base {
+  * {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+  }
 }
 
 html {
@@ -34,8 +36,8 @@ h1, h2, h3, h4 {
 }
 
 ::selection {
-  background: #111111;
-  color: #fafafa;
+  background: #1c1b19;
+  color: #f7f4ee;
 }
 
 img {

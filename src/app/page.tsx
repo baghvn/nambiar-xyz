@@ -1,63 +1,57 @@
 import Link from "next/link";
 
-const writing = [
+const pillars = [
   {
-    title: "Essays on technology, operations and AI",
-    note: "First essays in preparation.",
+    title: "Platforms and operations",
+    text: "Designing the platforms, operating models and teams that keep technology reliable as it grows.",
+  },
+  {
+    title: "AI in practice",
+    text: "What to automate, what to keep human, and how to govern new tools so they earn their place.",
+  },
+  {
+    title: "Writing",
+    text: "Notes on technology operations, operating models and the practical side of AI adoption.",
   },
 ];
 
 export default function Home() {
   return (
-    <div className="max-w-5xl mx-auto px-6 py-20 sm:py-28 lg:py-40">
-      {/* Identity */}
-      <section className="max-w-2xl">
-        <p className="text-xs tracking-[0.25em] uppercase text-[#888] mb-6">
+    <div>
+      <section className="mx-auto max-w-5xl px-6 pb-24 pt-24 sm:pt-36 lg:pt-44">
+        <p className="mb-8 text-[11px] uppercase tracking-[0.32em] text-[#8a7048]">
           Technology · Operations · AI
         </p>
-        <h1 className="font-[family-name:var(--font-cormorant)] text-3xl sm:text-5xl lg:text-6xl font-light leading-tight text-[#111] mb-8">
-          Building technology that works at scale, and writing about what we
-          learn along the way.
+        <h1 className="font-serif text-5xl font-light leading-[1.05] text-[#1c1b19] sm:text-7xl">
+          Vishnu Nambiar
         </h1>
-        <p className="text-sm sm:text-base text-[#555] leading-relaxed max-w-xl">
-          Notes on platforms, operating models and the practical side of AI
-          adoption.
+        <p className="mt-10 max-w-2xl font-serif text-2xl font-light leading-relaxed text-[#3a3731] sm:text-3xl">
+          Building technology that works at scale, and writing about what the
+          work teaches along the way.
         </p>
       </section>
 
-      <hr className="my-16 border-[#e5e5e5]" />
+      <div className="mx-auto max-w-5xl px-6">
+        <hr className="border-[#d9d2c3]" />
+      </div>
 
-      {/* Writing */}
-      <section>
-        <h2 className="text-xs tracking-[0.25em] uppercase text-[#111] mb-8">
-          Writing
-        </h2>
-        <ul className="space-y-6">
-          {writing.map((item) => (
-            <li key={item.title} className="border-b border-[#e5e5e5] pb-6">
-              <p className="text-lg sm:text-xl text-[#111] mb-2">{item.title}</p>
-              <p className="text-sm text-[#888]">{item.note}</p>
-            </li>
-          ))}
-        </ul>
+      <section className="mx-auto grid max-w-5xl gap-14 px-6 py-24 md:grid-cols-3">
+        {pillars.map((p) => (
+          <div key={p.title}>
+            <h2 className="mb-4 font-serif text-2xl font-light text-[#1c1b19]">
+              {p.title}
+            </h2>
+            <p className="text-sm leading-relaxed text-[#6f6a60]">{p.text}</p>
+          </div>
+        ))}
       </section>
 
-      {/* Photography placeholder */}
-      <section className="mt-20">
-        <h2 className="text-xs tracking-[0.25em] uppercase text-[#111] mb-4">
-          Photography
-        </h2>
-        <p className="text-sm text-[#888]">Coming soon.</p>
-      </section>
-
-      {/* Contact */}
-      <section className="mt-20">
+      <section className="mx-auto max-w-5xl px-6 pb-28">
         <Link
           href="/contact"
-          className="inline-flex items-center gap-3 text-xs tracking-widest uppercase text-[#111] border-b border-[#111] pb-1 hover:text-[#888] hover:border-[#888] transition-colors"
+          className="inline-flex items-center gap-4 border-b border-[#1c1b19] pb-2 text-[11px] uppercase tracking-[0.3em] text-[#1c1b19] transition-colors hover:border-[#8a7048] hover:text-[#8a7048]"
         >
-          Get in touch
-          <span>→</span>
+          Get in touch <span aria-hidden>→</span>
         </Link>
       </section>
     </div>

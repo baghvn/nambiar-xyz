@@ -1,12 +1,12 @@
 export default function Footer() {
   return (
-    <footer className="border-t border-[#e5e5e5] py-8 mt-24">
-      <div className="max-w-6xl mx-auto px-6 flex items-center justify-between">
-        <span className="text-xs tracking-widest uppercase text-[#aaa]">
+    <footer className="mt-32 border-t border-[#d9d2c3] py-10">
+      <div className="mx-auto flex max-w-5xl items-center justify-between px-6">
+        <span className="text-[11px] uppercase tracking-[0.28em] text-[#8a7048]">
           © {new Date().getFullYear()} Vishnu Nambiar
         </span>
-        <span className="text-xs tracking-widest uppercase text-[#aaa]">
-          Street & Travel Photography
+        <span className="text-[11px] uppercase tracking-[0.28em] text-[#8a7048]">
+          Technology · Operations · AI
         </span>
       </div>
     </footer>

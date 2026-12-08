@@ -1,60 +1,61 @@
-import Image from "next/image";
-import Link from "next/link";
-import { collections } from "@/lib/collections";
-
 export const metadata = {
-  title: "Work — Vishnu Nambiar",
-  description: "Photography collections by Vishnu Nambiar.",
+  title: "Portfolio — Vishnu Nambiar",
+  description: "Areas of work and selected engagements by Vishnu Nambiar.",
 };
 
-export default function WorkPage() {
-  return (
-    <div>
-      <section className="max-w-6xl mx-auto px-6 py-16 sm:py-24">
-        <div className="mb-12 sm:mb-16">
-          <p className="text-xs tracking-widest uppercase text-[#888] mb-4">
-            Portfolio
-          </p>
-          <h1 className="text-3xl sm:text-5xl font-light text-[#111]">Work</h1>
-        </div>
+const areas = [
+  {
+    title: "Technology operations",
+    text: "Running production platforms with clear ownership, measurable reliability and teams that can keep up with change.",
+  },
+  {
+    title: "Operating models",
+    text: "Structuring organisations, governance and vendor relationships so technology decisions are made close to the work.",
+  },
+  {
+    title: "AI adoption",
+    text: "Turning AI from demonstrations into dependable tools, with the controls, costs and data boundaries worked out up front.",
+  },
+];
 
-        <div className="space-y-20 sm:space-y-28">
-          {collections.map((col, i) => (
-            <Link
-              key={col.slug}
-              href={`/work/${col.slug}`}
-              className="group block"
-            >
-              {/* Always stack on mobile, side-by-side on lg+ */}
-              <div className="flex flex-col lg:grid lg:grid-cols-2 lg:gap-12 lg:items-center gap-6">
-                <div className={`relative aspect-[4/3] overflow-hidden bg-[#eee] ${i % 2 === 1 ? "lg:order-2" : ""}`}>
-                  <Image
-                    src={col.coverImage}
-                    alt={col.title}
-                    fill
-                    className="object-cover transition-transform duration-700 group-hover:scale-105"
-                    sizes="(max-width: 1024px) 100vw, 50vw"
-                  />
-                </div>
-                <div className={i % 2 === 1 ? "lg:order-1" : ""}>
-                  <p className="text-xs tracking-widest uppercase text-[#888] mb-3">
-                    {col.location} · {col.year}
-                  </p>
-                  <h2 className="text-xl sm:text-3xl font-light text-[#111] mb-4 group-hover:text-[#555] transition-colors">
-                    {col.title}
-                  </h2>
-                  <p className="text-sm text-[#666] leading-relaxed mb-6">
-                    {col.description}
-                  </p>
-                  <span className="text-xs tracking-widest uppercase text-[#111] border-b border-[#111] pb-1 group-hover:text-[#888] group-hover:border-[#888] transition-colors">
-                    View Collection →
-                  </span>
-                </div>
-              </div>
-            </Link>
-          ))}
-        </div>
-      </section>
+export default function PortfolioPage() {
+  return (
+    <div className="mx-auto max-w-5xl px-6 py-24 sm:py-32">
+      <p className="mb-6 text-[11px] uppercase tracking-[0.32em] text-[#8a7048]">
+        Portfolio
+      </p>
+      <h1 className="font-serif text-5xl font-light text-[#1c1b19] sm:text-6xl">
+        Work
+      </h1>
+      <p className="mt-8 max-w-2xl font-serif text-xl font-light leading-relaxed text-[#3a3731]">
+        Three areas I spend most of my time on.
+      </p>
+
+      <div className="mt-20 divide-y divide-[#d9d2c3] border-y border-[#d9d2c3]">
+        {areas.map((a, i) => (
+          <div
+            key={a.title}
+            className="grid gap-6 py-12 md:grid-cols-[1fr_2fr] md:gap-16"
+          >
+            <div className="flex items-baseline gap-4">
+              <span className="font-serif text-sm text-[#8a7048]">
+                0{i + 1}
+              </span>
+              <h2 className="font-serif text-2xl font-light text-[#1c1b19]">
+                {a.title}
+              </h2>
+            </div>
+            <p className="text-sm leading-relaxed text-[#6f6a60] sm:text-base">
+              {a.text}
+            </p>
+          </div>
+        ))}
+      </div>
+
+      <p className="mt-16 max-w-2xl text-sm leading-relaxed text-[#6f6a60]">
+        Selected engagements will be added here once each one has been reviewed
+        for what can be shared publicly.
+      </p>
     </div>
   );
 }
